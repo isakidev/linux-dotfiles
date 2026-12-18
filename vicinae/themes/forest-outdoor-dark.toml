@@ -1,0 +1,98 @@
+[meta]
+name = "Forest Outdoor"
+description = "Earthy forest-inspired dark theme"
+variant = "dark"
+inherits = "vicinae-dark"
+
+[colors.core]
+accent = "#8faf91"
+accent_foreground = "#090b09"
+background = "#090b09"
+foreground = "#d4d8d1"
+secondary_background = "#111411"
+border = "#292f29"
+
+[colors.main_window]
+border = "#292f29"
+footer = { background = "colors.core.secondary_background" }
+
+[colors.settings_window]
+border = "#292f29"
+
+[colors.accents]
+blue = "#829eae"
+green = "#8faf91"
+magenta = "#b18ca1"
+orange = "#c58b5a"
+red = "#c97868"
+yellow = "#c4ad78"
+cyan = "#78a99c"
+purple = "#a394b8"
+
+[colors.syntax]
+keyword = "#a3b9a0"
+control_flow = "#b49a75"
+function = "#c4ad78"
+type = "#8faf91"
+string = "#a9bd91"
+number = "#c58b5a"
+constant = "#b49a75"
+attribute = "#829eae"
+preprocessor = "#b18ca1"
+special = "#c4ad78"
+error = "#c97868"
+comment = "#687568"
+heading = "#8faf91"
+emphasis = "#b49a75"
+link = "#8faf91"
+link_target = "#a3b9a0"
+inline_code = "#c4ad78"
+marker = "#a9bd91"
+
+[colors.shortcut]
+border = "colors.core.border"
+
+[colors.text]
+default = "colors.core.foreground"
+muted = "#929b90"
+danger = "#c97868"
+success = "#8faf91"
+placeholder = "#687568"
+selection = { background = "#8faf91", foreground = "#090b09" }
+
+[colors.text.links]
+default = "#a3b894"
+visited = "#a394b8"
+
+[colors.input]
+border = "#292f29"
+border_focus = "#8faf91"
+border_error = "#c97868"
+
+[colors.button.primary]
+background = "#1b221b"
+foreground = "#d4d8d1"
+hover = { background = "#bb1b221b" }
+focus = { outline = "colors.core.accent" }
+
+[colors.list.item.hover]
+foreground = "#d4d8d1"
+secondary_foreground = "#a9b3a5"
+
+[colors.list.item.selection]
+background = "#1b221b"
+foreground = "#d4d8d1"
+secondary_background = "#1b221b"
+secondary_foreground = "#a9b3a5"
+
+[colors.grid.item]
+background = "#111411"
+hover = { outline = "#8faf91" }
+selection = { outline = "#8faf91" }
+
+[colors.scrollbars]
+background = "#292f29"
+
+[colors.loading]
+bar = "#8faf91"
+spinner = "#d4d8d1"

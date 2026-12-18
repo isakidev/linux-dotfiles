@@ -1,5 +1,5 @@
 general.import = [
-  "~/.config/alacritty/catppuccin-mocha.toml"
+   "~/.config/alacritty/themes/forest-outdoor.toml"
 ]
 
 [window.padding]

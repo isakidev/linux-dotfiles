@@ -19,7 +19,7 @@ require("hyprland-gui")
 
 local terminal = "alacritty"
 local fileManager = "thunar"
-local menu = "rofi -show drun"
+local menu = "vicinae toggle"
 
 
 -------------------
@@ -32,6 +32,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("hypridle")
     hl.exec_cmd("swaync")
     hl.exec_cmd("waybar")
+    hl.exec_cmd("vicinae server")
 end)
 
 
@@ -64,13 +65,12 @@ hl.config({
         col = {
             active_border = {
                 colors = {
-                    "rgba(cba6f7ff)",
-                    "rgba(f2cdcdff)",
+			"rgba(8faf91ff)",
+            		"rgba(365c42ff)",
                 },
                 angle = 45,
             },
-
-            inactive_border = "rgba(595959aa)",
+		inactive_border = "rgba(292f29cc)",
         },
 
         resize_on_border = false,
@@ -82,6 +82,10 @@ hl.config({
     decoration = {
         rounding = 8,
         rounding_power = 2,
+
+       active_opacity = 0.90,
+       inactive_opacity = 0.85,
+       fullscreen_opacity = 1.0,
 
         shadow = {
             enabled = true,
@@ -101,6 +105,10 @@ hl.config({
     animations = {
         enabled = true,
     },
+
+   render = {
+       cm_auto_hdr = 0,
+   }
 })
 
 
@@ -277,8 +285,11 @@ hl.animation({
 ---- DWINDLE --------
 ---------------------
 
--- Original config had these commented out,
--- so they are intentionally not enabled here.
+hl.config({ 
+    dwindle = { 
+        preserve_split = true 
+    }
+})
 
 
 ---------------------
@@ -300,6 +311,9 @@ hl.config({
     misc = {
         force_default_wallpaper = -1,
         disable_hyprland_logo = true,
+
+	key_press_enables_dpms = true,
+        mouse_move_enables_dpms = true
     },
 })
 
